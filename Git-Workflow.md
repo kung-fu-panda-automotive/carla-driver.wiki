@@ -6,8 +6,8 @@ Getting the code
 
  - Fork the `kung-fu-panda-automotive/carla-driver` repository to your own account using the fork button on the top-right of the GitHub page.
  - Clone your repository, ie.:
-   - If you use ssh: `git clone git@github.com:ljanyst/carla-driver.git`
-   - If you use https: `git clone https://github.com/ljanyst/carla-driver.git`
+   - If you use ssh: `git clone git@github.com:username/carla-driver.git`
+   - If you use https: `git clone https://github.com/username/carla-driver.git`
  - Add upstream, ie.:
    - If you use ssh: `git remote add upstream git@github.com:kung-fu-panda-automotive/carla-driver.git`
    - If you use https: `git remote add upstream https://github.com/ljanyst/carla-driver.git`
