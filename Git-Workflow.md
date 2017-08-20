@@ -32,7 +32,7 @@ Creating a pull request
  - Repeat until the request is merged
  - Delete the branch when merged
 
-Udating your repository with upstream changes
+Updating your repository with upstream changes
 ---------------------------------------------
 
 If somebody else's (or yours) changes were merged to the main repo and you want your local repo to reflect them, do:
