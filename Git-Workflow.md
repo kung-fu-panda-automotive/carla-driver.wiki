@@ -29,7 +29,7 @@ Creating a pull request
  - Make sure that it compiles with `catkin_make`
  - Make sure that pylint passes: `./run-pylint.sh` in the top directory
  - Push all the patches to GitHub: `git push origin my-work`
- - Create a pull request against `kung-fu-panda-automotive/carla-driver` using the web interface
+ - Create a pull request against `kung-fu-panda-automotive/carla-driver` using the web interface in your account (not the kung-fu-panda's - that will make a request against Udacity).
  - Wait for the request to be reviewed
  - If changes are requested, make the changes, commit them to your `my-work` branch, and push the new commits to GitHub: `git push origin my-work`
  - Repeat until the request is merged
