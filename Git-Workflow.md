@@ -37,12 +37,12 @@ Creating a pull request
 Udating your repository with upstream changes
 ---------------------------------------------
 
-If somebody else's (or your) changes were merged to the main repo and you want your local repo to reflect them, do:
+If somebody else's (or yours) changes were merged to the main repo and you want your local repo to reflect them, do:
 
  - Fetch the changes from upstream: `git fetch upstream`
  - Go to your local master branch: `git checkout master`
  - Rebase it: `git rebase upstream/master`
- - Push your local master to your HitHub: `git push origin master`
+ - Push your local master to your GitHub: `git push origin master`
 
 You can and probably should update your current work branch too to avoid merge conflicts in your future pull request:
 
