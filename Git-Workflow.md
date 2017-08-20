@@ -10,7 +10,7 @@ Getting the code
    - If you use https: `git clone https://github.com/username/carla-driver.git`
  - Add upstream, ie.:
    - If you use ssh: `git remote add upstream git@github.com:kung-fu-panda-automotive/carla-driver.git`
-   - If you use https: `git remote add upstream https://github.com/ljanyst/carla-driver.git`
+   - If you use https: `git remote add upstream https://github.com/kung-fu-panda-automotive/carla-driver.git`
 
 Working on the code
 -------------------
