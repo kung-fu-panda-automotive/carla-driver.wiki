@@ -1,6 +1,3 @@
-Git workflow
-============
-
 Getting the code
 ----------------
 
