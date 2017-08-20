@@ -44,6 +44,8 @@ If somebody else's (or yours) changes were merged to the main repo and you want 
  - Rebase it: `git rebase upstream/master`
  - Push your local master to your GitHub: `git push origin master`
 
+Please avoid doing `git pull`, having fetch & rebase workflow results in a more readable history.
+
 You can and probably should update your current work branch too to avoid merge conflicts in your future pull request:
 
  - Checkout the branch: `git checkout my-work`
