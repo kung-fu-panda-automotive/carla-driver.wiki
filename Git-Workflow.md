@@ -5,6 +5,7 @@ Getting the code
  - Clone your repository, ie.:
    - If you use ssh: `git clone git@github.com:username/carla-driver.git`
    - If you use https: `git clone https://github.com/username/carla-driver.git`
+ - Make sure to move inside the directory ie.: `cd carla-driver`
  - Add upstream, ie.:
    - If you use ssh: `git remote add upstream git@github.com:kung-fu-panda-automotive/carla-driver.git`
    - If you use https: `git remote add upstream https://github.com/kung-fu-panda-automotive/carla-driver.git`
