@@ -31,7 +31,7 @@ Creating a pull request
  - Wait for the request to be reviewed
  - If changes are requested, make the changes, commit them to your `my-work` branch, and push the new commits to GitHub: `git push origin my-work`
  - Repeat until the request is merged
- - Delete the branch when merged
+ - Delete the branch when merged `git branch -D my-work`
 
 Updating your repository with upstream changes
 ---------------------------------------------
