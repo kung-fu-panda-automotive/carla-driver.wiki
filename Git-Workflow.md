@@ -30,7 +30,7 @@ Creating a pull request
  - Create a pull request against `kung-fu-panda-automotive/carla-driver` using the web interface in your account (not the kung-fu-panda's - that will make a request against Udacity).
  - Wait for the request to be reviewed
  - If changes are requested, make the changes, commit them to your `my-work` branch, and push the new commits to GitHub: `git push origin my-work`
- - Repeat until the request is merged
+ - Repeat until the request is merged (person merging should choose 'Rebase and Merge')
  - Delete the branch when merged `git branch -D my-work`
 
 Updating your repository with upstream changes
