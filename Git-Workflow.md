@@ -1,6 +1,8 @@
 Getting the code
 ----------------
 
+[Visual Git Reference](http://marklodato.github.io/visual-git-guide/index-en.html)
+
  - Fork the `kung-fu-panda-automotive/carla-driver` repository to your own account using the fork button on the top-right of the GitHub page.
  - Clone your repository, ie.:
    - If you use ssh: `git clone git@github.com:username/carla-driver.git`
