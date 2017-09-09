@@ -11,7 +11,7 @@ Put data in `DIR` directory, created the following launch file:
 ```xml
 <launch>
   <node pkg="rosbag" type="play" name="rosbag" args="-d 2 DIR/loop_with_traffic_light.bag"/>
-  <node name="extract" pkg="image_view" type="extract_images" respawn="false" output="screen">
+  <node name="image_saver" pkg="image_view" type="extract_images" respawn="false" output="screen">
     <remap from="image" to="/image_raw"/>
   </node>
 </launch>
